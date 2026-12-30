@@ -1,123 +1,54 @@
 //% color="#0078D7" icon="\uf11c" block="Typing"
 namespace Typing {
-    let currentText = ">"
+    let text = ""
     let textSprite: TextSprite = null
+
+    function addLetter(letter: string) {
+        text = text + letter
+        if (textSprite) {
+            textSprite.setText(text)
+            textSprite.left = 5
+        }
+    }
 
     //% block="start typing"
     export function startTyping() {
-        let text = ""
+        text = ""
         textSprite = textsprite.create(text)
         textSprite.left = 5
 
-        browserEvents.Y.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "y"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.M.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "m"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.A.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "a"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.D.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "d"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.H.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "h"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.U.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "u"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.J.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "j"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.P.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "p"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.F.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "f"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.Q.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "q"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.X.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "x"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.E.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "e"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.Z.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "z"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.L.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "l"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.I.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "i"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.B.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "b"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.G.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "g"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.S.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "s"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.O.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "o"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.V.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "v"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.W.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "w"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.K.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "k"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.N.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "n"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.R.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "r"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.T.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "t"
-            textSprite = textsprite.create(text)
-        })
-        browserEvents.C.onEvent(browserEvents.KeyEvent.Pressed, function () {
-            text = "" + text + "c"
-            textSprite = textsprite.create(text)
-        })
-
+        browserEvents.A.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("a") })
+        browserEvents.B.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("b") })
+        browserEvents.C.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("c") })
+        browserEvents.D.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("d") })
+        browserEvents.E.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("e") })
+        browserEvents.F.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("f") })
+        browserEvents.G.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("g") })
+        browserEvents.H.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("h") })
+        browserEvents.I.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("i") })
+        browserEvents.J.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("j") })
+        browserEvents.K.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("k") })
+        browserEvents.L.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("l") })
+        browserEvents.M.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("m") })
+        browserEvents.N.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("n") })
+        browserEvents.O.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("o") })
+        browserEvents.P.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("p") })
+        browserEvents.Q.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("q") })
+        browserEvents.R.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("r") })
+        browserEvents.S.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("s") })
+        browserEvents.T.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("t") })
+        browserEvents.U.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("u") })
+        browserEvents.V.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("v") })
+        browserEvents.W.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("w") })
+        browserEvents.X.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("x") })
+        browserEvents.Y.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("y") })
+        browserEvents.Z.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter("z") })
+        browserEvents.Space.onEvent(browserEvents.KeyEvent.Pressed, function () { addLetter(" ") })
     }
 
-    //% block="typed text"
-    export function getTypedText(): string {
-        return currentText
+    //% block="text"
+    export function getText(): string {
+        return text
     }
 }
+
