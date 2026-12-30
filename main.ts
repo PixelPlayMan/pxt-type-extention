@@ -17,9 +17,6 @@ browserEvents.L.onEvent(browserEvents.KeyEvent.Pressed, function () {
 browserEvents.M.onEvent(browserEvents.KeyEvent.Pressed, function () {
     text = "" + text + "m"
 })
-controller.B.onEvent(ControllerButtonEvent.Pressed, function () {
-	
-})
 browserEvents.P.onEvent(browserEvents.KeyEvent.Pressed, function () {
     text = "" + text + "p"
 })
